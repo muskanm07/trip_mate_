@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✈️ TripMate
 
-## Getting Started
+**Your journey, your way.**
 
-First, run the development server:
+TripMate is a travel-planning web application designed to help users organize trips, discover destinations, manage itineraries, and keep track of travel budgets — all in one place.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The goal is to make travel planning simpler through a clean, intuitive, and user-friendly experience.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Currently Implemented
+- Clean, modern landing page.
+- Hero section with travel-focused messaging.
+- Featured destination cards.
+- Product benefits section.
+- Call-to-action sections.
+- Navigation interface.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Planned Features
+- Create and manage trips.
+- Save and organize travel plans.
+- Day-wise itinerary management.
+- Travel budget and expense tracking.
+- Destination search and discovery.
+- Weather information.
+- Currency conversion.
+- Persistent trip data.
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** Next.js
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Icons:** Lucide React
+- **Development:** Node.js and npm
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Getting Started
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Prerequisites
 
-## Deploy on Vercel
+Make sure you have Node.js and npm installed.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Installation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Clone the repository:
+
+   ```bash
+   git clone <your-repository-url>
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd trip_mate_
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📁 Project Goals
+
+TripMate is being developed as a practical travel-planning application, with an emphasis on:
+
+- Intuitive user experience.
+- Reusable and maintainable components.
+- Type-safe development.
+- Responsive design.
+- Meaningful integrations with external APIs.
+
+## 🗺️ Roadmap
+
+- [x] Project setup
+- [x] Landing page UI
+- [x] Featured destinations
+- [ ] Responsive design improvements
+- [ ] Create Trip functionality
+- [ ] Trip management (CRUD)
+- [ ] Itinerary management
+- [ ] Budget tracking
+- [ ] Backend and database integration
+- [ ] External API integrations
+- [ ] Deployment
+
+## 📌 Project Status
+
+TripMate is currently under development. The landing page is implemented, and the next phase focuses on building the core trip-planning functionality.
+
+---
+
+**TripMate — Your next adventure is one plan away.**pp/building-your-application/deploying) for more details.
