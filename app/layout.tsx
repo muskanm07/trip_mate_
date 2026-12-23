@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/src/components/Navbar";
-import Hero from "@/src/components/Hero";
-import DestinationCard from "@/src/components/DestinationCard";
-import WhyTripmate from "@/src/components/WhyTripMate";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -29,9 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <Navbar/>
-        <Hero/>
-        <DestinationCard/>
-        <WhyTripmate/>
+        
         {children}</body>
     </html>
   );
